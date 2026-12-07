@@ -32,10 +32,10 @@ QA Engineer with more than 10 years in manual and exploratory testing, across si
 
 ### Quality Engineer, GovTech Procurement (LKPP Project) via PT Infomedia Nusantara
 
-Government procurement | Jakarta, Indonesia | Jul 2026 to present | Contract
+Government procurement | Jakarta, Indonesia | Jul 2026 to Dec 2026 | Contract
 
 - Tested e-Katalog and Sistem Informasi Penyedia in Staging and PreProduction, focusing on the order, cart, and logistics flows that carry the most risk
-- Wrote 214 test cases for the Order area in Squash TM and owned 36 JIRA QA sub-tests for Staging and PreProduction, with 24 of them passing, then reported 18 defects in JIRA
+- Wrote 214 test cases for the Order area in Squash TM and owned 36 JIRA QA sub-tests for Staging and PreProduction, with 24 of them passing, then reported 18 defects in JIRA, all within six months
 - Designed test scenarios for order flows with addendum, down payment, and retention, and kept the existing Playwright Ruby scripts running for their regression
 - Wrote the instructions and skills for QA agents in Multica, which then drafted 132 of those test cases from requirement reading to execution
 
