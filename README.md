@@ -11,8 +11,9 @@ My resume, in Markdown and PDF. Both files always have the same content.
 
 The two links above are stable aliases. They always point to the newest version, so a saved link does not break when I update the file.
 
-- The current dated versions are `Idris-Ardi-Resume-WFO-EN-2026-12-01.md` and `Idris-Ardi-Resume-Remote-EN-2026-12-01.md`, with the PDF files next to them.
+- The current dated versions are `Idris-Ardi-Resume-WFO-EN-2026-12-07.md` and `Idris-Ardi-Resume-Remote-EN-2026-12-07.md`, with the PDF files next to them.
 - The alias and the dated file hold identical content. The alias is refreshed whenever a new dated version is added.
+- The `2026-12-07` files change two lines in the GovTech role: the contract now ends `Dec 2026`, and the QA numbers are marked `all within six months`. The numbers themselves are unchanged.
 - The `2026-12-01` files carry the same wording as `2026-11-26`. The date marks the republish, not a rewrite.
 - Both versions are ATS-oriented: one column, no tables, no icons, no skill bars, no text inside images. The text stays selectable, so a screening tool reads the same content a person sees.
 - The Jakarta version marks the location as Jakarta Greater Area and does not mention remote availability.
