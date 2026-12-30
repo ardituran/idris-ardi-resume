@@ -6,7 +6,7 @@ idris.ardi.qa@gmail.com | +62 857-1714-1630 | linkedin.com/in/idrisardi | github
 
 ## Ringkasan
 
-QA Engineer dengan pengalaman lebih dari 10 tahun di pengujian manual dan eksploratif, di enam bidang: pengadaan pemerintah, edutech, fintech, e-commerce, SaaS, dan layanan TI. Saya menguji alur web, mobile, dan API, lalu menuliskan temuan dengan langkah yang bisa langsung diikuti developer. Sejak 2024 saya ikut merawat skrip Playwright. Sejak Agustus 2026 saya menulis instruksi dan skill untuk agent QA di Multica, dari membaca requirement sampai menjalankan eksekusi. Saya memandang produk yang saya uji sebagai tanggung jawab saya, dan saya cepat beradaptasi di tim baru.
+QA Engineer dengan pengalaman lebih dari 10 tahun di pengujian manual dan eksploratif, di enam bidang: pengadaan pemerintah, edutech, fintech, e-commerce, SaaS, dan layanan TI. Saya menguji alur web, mobile, dan API, lalu menuliskan temuan dengan langkah yang bisa langsung diikuti developer. Sejak 2024 saya ikut merawat skrip Playwright. Sejak Agustus 2026 saya menulis prompt, instruksi, dan skill untuk agent QA di Multica, dari membaca requirement sampai menjalankan eksekusi. Saya memandang produk yang saya uji sebagai tanggung jawab saya, dan saya cepat beradaptasi di tim baru.
 
 ## Keahlian Inti
 
