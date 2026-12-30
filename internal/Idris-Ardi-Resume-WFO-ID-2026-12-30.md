@@ -25,7 +25,7 @@ QA Engineer dengan pengalaman lebih dari 10 tahun di pengujian manual dan eksplo
 - Pengujian platform: web, mobile (iOS, Android, Flutter)
 - Otomasi (tingkat pemakaian): Playwright (JavaScript, TypeScript), Maestro, Gherkin
 - Uji performa (tingkat pemakaian): k6
-- Perkakas AI: Kilo Code di Cursor, agent Multica, Gemini, Perplexity
+- Perkakas AI: agent Multica, Gemini, Perplexity
 - Kontrol versi: Git, GitHub
 
 ## Pengalaman Kerja
