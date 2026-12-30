@@ -7,7 +7,7 @@ English: professional working proficiency in writing (chat, email, documentation
 
 ## Summary
 
-QA Engineer with more than 10 years in manual and exploratory testing, across six industries: government procurement, edtech, fintech, e-commerce, SaaS, and IT services. I work well in writing: findings go out as clear reproduction steps, not as long chat threads. I test web, mobile, and API flows. Since 2024 I help maintain Playwright scripts. Since August 2026 I design the instructions and skills behind QA agents in Multica, so they can read requirements, draft and review test cases, and run execution. I also use Kilo Code in Cursor to help with automation scripts.
+QA Engineer with more than 10 years in manual and exploratory testing, across six industries: government procurement, edtech, fintech, e-commerce, SaaS, and IT services. I work well in writing: findings go out as clear reproduction steps, not as long chat threads. I test web, mobile, and API flows. Since 2024 I help maintain Playwright scripts. Since August 2026 I design the instructions and skills behind QA agents in Multica, so they can read requirements, draft and review test cases, and run execution. I take ownership of the product I test and adapt quickly to new teams.
 
 ## Core Competencies
 
