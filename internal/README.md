@@ -6,8 +6,6 @@ Files in this folder are not shown on the repository front page. I keep them for
 | --- | --- | --- |
 | `Idris-Ardi-Resume-WFO-ID-2026-12-30.md` | Same resume in Indonesian, for on-site roles in Jakarta Greater Area | When the recruiter or the company works in Indonesian |
 | `Idris-Ardi-Resume-WFO-ID-2026-12-30.pdf` | PDF of that file, built from the Markdown with the same template as the two English versions | Same situations, when a PDF is needed |
-| `Idris-Ardi-Resume-2026-11-19.md` | Previous default version, English, last changed 2026-11-19 | Kept for reference and for links that still point here |
-| `Idris-Ardi-Resume.pdf` | PDF of that previous default version, printed from Chrome, not generated from the Markdown | Kept under its old name as a historical file |
 
 The two files I send by default are in the repository root:
 
@@ -16,4 +14,4 @@ The two files I send by default are in the repository root:
 
 Each of those has a dated twin, for example `Idris-Ardi-Resume-WFO-EN-2026-12-30.md`. The dated file is the version I keep, the undated one is the stable alias linked from the front page.
 
-Full history of every version, including old designs, is in the private archive `ardituran/idris-ardi-resume-history`.
+Older internal versions, including the previous default `Idris-Ardi-Resume.md` and `Idris-Ardi-Resume.pdf`, live in the private archive `ardituran/idris-ardi-resume-history`. Full history of every version, including old designs, is also in that archive.
