@@ -11,7 +11,7 @@ My resume, in Markdown and PDF. Both files always have the same content.
 
 The two links above are stable aliases. They always point to the newest version, so a saved link does not break when I update the file.
 
-- The files here are stable aliases without a date. They are byte-identical copies of the `2026-12-30` versions in the private archive `ardituran/idris-ardi-resume-history`, folder `2026-12-30/`.
+- The files here are stable aliases without a date. They are byte-identical copies of the `2026-12-30` versions in the private archive `ardituran/idris-ardi-resume-history`, folder `snapshots/2026-12-30/`.
 - Every wording change and older version is recorded in that private archive.
 - Both versions are ATS-oriented: one column, no tables, no icons, no skill bars, no text inside images. The text stays selectable, so a screening tool reads the same content a person sees.
 - The Jakarta version marks the location as Jakarta Greater Area and does not mention remote availability.
