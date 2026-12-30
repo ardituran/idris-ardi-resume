@@ -26,7 +26,7 @@ QA Engineer with more than 10 years in manual and exploratory testing, across si
 - Platform testing: web applications, mobile (iOS, Android, Flutter)
 - Test automation (exposure): Playwright (JavaScript, TypeScript), Maestro, Gherkin
 - Performance testing (exposure): k6
-- AI-assisted tooling: Kilo Code in Cursor, Multica agents, Gemini, Perplexity
+- AI-assisted tooling: Multica agents, Gemini, Perplexity
 - Version control: Git, GitHub
 
 ## Work Experience
