@@ -2,8 +2,6 @@
 
 My resume, in Markdown and PDF. Both files always have the same content.
 
-Repo overview, FAQ, and docs index: [docs/repo-card.md](docs/repo-card.md).
-
 ## Resume files
 
 | Target | Markdown | PDF |
@@ -13,10 +11,8 @@ Repo overview, FAQ, and docs index: [docs/repo-card.md](docs/repo-card.md).
 
 The two links above are stable aliases. They always point to the newest version, so a saved link does not break when I update the file.
 
-- The current dated versions are `Idris-Ardi-Resume-WFO-EN-2026-12-30.md` and `Idris-Ardi-Resume-Remote-EN-2026-12-30.md`, with the PDF files next to them.
-- The alias and the dated file hold identical content. The alias is refreshed whenever a new dated version is added.
-- The `2026-12-30` files replace one sentence in Summary: `I also use Kilo Code in Cursor to help with automation scripts.` becomes `I take ownership of the product I test and adapt quickly to new teams.` They also remove Kilo Code from the AI-assisted tooling line, which now reads `AI-assisted tooling: Multica agents, Gemini, Perplexity` (Indonesian: `Perkakas AI: agent Multica, Gemini, Perplexity`). Page count and spacing are unchanged.
-- Earlier changes (2026-12-23, 2026-12-01, and older) are recorded in the private archive `ardituran/idris-ardi-resume-history`.
+- The files here are stable aliases without a date. They are byte-identical copies of the `2026-12-30` versions in the private archive `ardituran/idris-ardi-resume-history`, folder `2026-12-30/`.
+- Every wording change and older version is recorded in that private archive.
 - Both versions are ATS-oriented: one column, no tables, no icons, no skill bars, no text inside images. The text stays selectable, so a screening tool reads the same content a person sees.
 - The Jakarta version marks the location as Jakarta Greater Area and does not mention remote availability.
 - The remote version adds the time zone (UTC+7, WIB), remote availability, and a line about working in English.
@@ -29,7 +25,7 @@ The two links above are stable aliases. They always point to the newest version,
 
 ## How I keep versions
 
-- File names carry the modification date, written as `YYYY-MM-DD` in Jakarta time (UTC+7), for example `2026-12-30`.
+- In the private archive, file names carry the modification date, written as `YYYY-MM-DD` in Jakarta time (UTC+7), for example `2026-12-30`.
 - Markdown is the source. The PDF is generated from it, so the two never drift apart.
 - This page shows only the versions I send. Older files and every change live in my private archive, `ardituran/idris-ardi-resume-history`.
 - The Indonesian version lives in `internal/` and is not shown on this page.
