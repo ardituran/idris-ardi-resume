@@ -92,6 +92,10 @@ Solusi TI | Jakarta, Indonesia | Jun 2014 sampai Sep 2017
 - Menguji sistem klien enterprise di bidang keuangan (Astra Credit ITSM), logistik (MyJNE), otomotif (suku cadang Toyota), dan startup teknologi (Invisee), di web dan mobile
 - Memegang perencanaan tes dan dokumentasi defect di JIRA, sambil melewati tiga tahun dan empat bidang klien di perusahaan yang sama
 
+## Proyek
+
+Hotel Planisphere BDD test suite, proyek pribadi (2026). Playwright, TypeScript, Gherkin, Faker, Allure, dan CI. 14 skenario menjadi 38 test case, 5 di antaranya negatif. github.com/ardituran/hotel-planisphere-bdd-playwright-typescript
+
 ## Pendidikan
 
 Sarjana Komputer (S.Kom.)
