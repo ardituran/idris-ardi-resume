@@ -93,6 +93,10 @@ IT solutions | Jakarta, Indonesia | Jun 2014 to Sep 2017
 - Tested enterprise client systems across finance (Astra Credit ITSM), logistics (MyJNE), automotive (Toyota spare parts), and tech startups (Invisee), on web and mobile
 - Owned test planning and defect documentation in JIRA, and saw the same employer through three years and four industries
 
+## Projects
+
+Hotel Planisphere BDD test suite, personal project (2026). Playwright, TypeScript, Gherkin, Faker, Allure, and CI. 14 scenarios become 38 test cases, 5 of them negative. github.com/ardituran/hotel-planisphere-bdd-playwright-typescript
+
 ## Education
 
 Bachelor of Science in Information Systems (B.Sc.IS)
